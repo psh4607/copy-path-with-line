@@ -1,0 +1,20 @@
+{
+  "name": "copy-path-with-line",
+  "displayName": "Copy Path With Line",
+  "description": "Copy relative file path with line number(s) in @path#line format",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.78.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copyPathWithLine.copy",
+        "title": "Copy Path With Line Number"
+      }
+    ]
+  }
+}
